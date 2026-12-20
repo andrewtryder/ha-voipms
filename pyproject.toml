@@ -17,7 +17,7 @@ dev = [
     "pytest-socket==0.8.1",
     "ruff==0.17.6",
     "voluptuous==0.16.0",
-    "zeep==4.3.3",
+    "zeep==5.0.0",
 ]
 
 [tool.uv]
