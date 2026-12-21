@@ -80,4 +80,6 @@ You can update your API password, default DID, or automatic webhook setting late
 
 Report reproducible bugs through [GitHub issues](https://github.com/andrewtryder/ha-voipms/issues). See the [VoIP.ms API documentation](https://voip.ms/m/apidocs.php) for provider API details.
 
+If this integration is useful to you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/andrewtryder) or [Ko-fi](https://ko-fi.com/andrewtryder).
+
 This is an unofficial community project and is not affiliated with, endorsed by, or sponsored by VoIP.ms. Distributed under the [MIT License](LICENSE).
