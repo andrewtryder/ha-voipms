@@ -68,6 +68,11 @@ jobs:
           else
             uv venv .venv-compat
             uv pip install --python .venv-compat/bin/python --upgrade ruff==0.17.5 zeep coverage pytest-socket pytest-homeassistant
+            # pytest-homeassistant patches Bluetooth helpers before every test.
+            # Match the installed HA release even when pip resolves a newer API.
+            manifest=(.venv-compat/lib/python*/site-packages/homeassistant/components/bluetooth/manifest.json)
+            bluetooth=$(jq -er '.requirements[] | select(startswith("habluetooth=="))' "${manifest[0]}")
+            uv pip install --python .venv-compat/bin/python "$bluetooth"
           fi
       - name: Run pre-commit hooks (locked baseline)
         if: matrix.pytest-ha == 'locked'
