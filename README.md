@@ -6,6 +6,7 @@ Monitor your VoIP.ms account balance, SIP subaccount registration, call activity
 
 [![Latest release](https://img.shields.io/github/v/release/andrewtryder/ha-voipms?style=flat-square)](https://github.com/andrewtryder/ha-voipms/releases/latest)
 [![CI on main](https://img.shields.io/github/actions/workflow/status/andrewtryder/ha-voipms/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/andrewtryder/ha-voipms/actions/workflows/ci.yml)
+[![HA compatibility on main](https://github.com/andrewtryder/ha-voipms/actions/workflows/ha-smoketest.yml/badge.svg?branch=main&event=push)](https://github.com/andrewtryder/ha-voipms/actions/workflows/ha-smoketest.yml)
 [![License](https://img.shields.io/github/license/andrewtryder/ha-voipms?style=flat-square)](LICENSE)
 [![HACS custom integration](https://img.shields.io/badge/HACS-Custom-orange?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrewtryder&repository=ha-voipms&category=integration)
 
